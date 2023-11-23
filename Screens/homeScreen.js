@@ -8,8 +8,12 @@ export default function HomeScreen() {
   const navigation = useNavigation();
 
   return (
-    <View style={{flex: 1,justifyContent: 'center', alignItems: 'center'}}>
-      <Text>Muslim Button !</Text>
+
+    <View style={{ flex: 1, justifyContent: 'center' }}>
+      <TouchableOpacity onPress={()=>navigation.navigate('detail')}>
+        <Text>Muslim Button !</Text>
+      </TouchableOpacity>
+
     </View>
   );
 }
