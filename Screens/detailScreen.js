@@ -5,13 +5,15 @@ import { AntDesign } from '@expo/vector-icons';
 const { width, height } = Dimensions.get('screen');
 import { useNavigation } from '@react-navigation/core';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { Ionicons } from '@expo/vector-icons';
+import { FontAwesome } from '@expo/vector-icons';
 
 export default function DetailScreen() {
   const [like, setLiked] = useState(false);  // Corrected line
   const navigation = useNavigation();
 
   return (
-    <View>
+    <View style={{ backgroundColor:"white"}}>
       <View style={{ width: width, height: 0.5 * height, backgroundColor: '#22262b' }}>
         <View style={{ marginTop: 80, flexDirection: "row", justifyContent: 'space-between', marginHorizontal: 40, alignItems: 'center' }}>
           <TouchableOpacity onPress={() => navigation.goBack()}>
@@ -29,20 +31,20 @@ export default function DetailScreen() {
           </TouchableOpacity>
         </View>
 
-        <ImageBackground source={require("../Assets/sample1.png")} style={{ flex: 1, position: 'absolute', width: '100%', height: '100%', marginLeft: 100, marginTop: 20 }} />
+        <ImageBackground source={require("../Assets/sample1.png")} style={{ flex: 1, position: 'absolute', resizeMode: 'contain', height: 350,width: 400, marginLeft: 90, marginTop: 110 }} />
 
       </View>
 
       <View style={{ height: 0.5 * height, width: width, backgroundColor: 'white', borderTopLeftRadius: 30, borderTopRightRadius: 30, top: -30 }}>
         <View style={{ marginTop: 25, justifyContent: "space-between", flexDirection: "row", marginHorizontal: 15, alignItems: "center" }}>
-          <Text style={{ fontSize: 30, fontWeight: "bold" }}>Tesla Model 3</Text>
+          <Text style={{ fontSize: 30, fontWeight: "bold" }}>Honda Accord Sport</Text>
           <View style={{ flexDirection: "row", alignItems: "center", }}>
             <AntDesign name="star" size={24} color="#fbb14a" style={{ marginRight: 10 }} />
             <Text style={{ fontSize: 20, fontWeight: 600 }}>(4.5)</Text>
           </View>
         </View>
         <View style={{ marginTop: 25, marginHorizontal: 15 }}>
-          <Text numberOfLines={2} style={{ fontSize: 16, color: "gray" }}>The Tesla Model 3 is an electric sedan known for its high performance, impressive range, and sleek design. Equipped with advanced features like Autopilot, it has made a significant impact on the electric vehicle market, becoming one of the best-selling electric cars globally. For the latest details, it's advisable to check Tesla's official sources.</Text>
+          <Text numberOfLines={2} style={{ fontSize: 16, color: "gray" }}>The 2013 Honda Accord Sport is a midsize sedan known for its modern design, balanced performance with a 2.4-liter four-cylinder engine, and sporty features like 18-inch alloy wheels. It offers a spacious and comfortable interior, safety features, and Honda's reputation for reliability.</Text>
 
         </View>
         <View style={{ marginTop: 25, marginHorizontal: 15 }}>
@@ -51,19 +53,35 @@ export default function DetailScreen() {
         <View style={{ flex: 1,flexDirection: "row" }}>
           <View style={{ backgroundColor: "#f3f5f7", height: 165, width: 120, marginLeft: 15, marginTop: 10, borderTopLeftRadius: 30, borderTopRightRadius: 30, top: 2, borderBottomLeftRadius: 30, borderBottomRightRadius: 30, }} >
             <View style = {{marginTop:10, marginLeft:15,height: 50,width: 50, backgroundColor:"white", borderRadius: 80, padding:10, alignItems:"center"}}>
-          <MaterialCommunityIcons name="car-seat" size={24} color="black" />
+            <FontAwesome name="calendar" size={24} color="black" />
             </View> 
-            <Text style ={{flexDirection:"row",marginTop:20,marginLeft:15, color:"#6c6e72", fontSize:20 }}>Total</Text>
-            <Text style={{flexDirection:"row",marginTop:20,marginLeft:15, color:"#6c6e72", fontSize:20 }}></Text>
-          </View>
-          <View style={{ backgroundColor: "#f3f5f7", height: 165, width: 120, marginLeft: 15, marginTop: 10, borderTopLeftRadius: 30, borderTopRightRadius: 30, top: 2, borderBottomLeftRadius: 30, borderBottomRightRadius: 30, }} >
+            <Text style ={{marginTop:20,marginLeft:19, color:"#6c6e72", fontSize:20 }}>Year</Text>
+            <Text style ={{marginTop:10,marginLeft:15, color:"black", fontSize:20, fontWeight:"500" }}> 2019</Text>
 
           </View>
           <View style={{ backgroundColor: "#f3f5f7", height: 165, width: 120, marginLeft: 15, marginTop: 10, borderTopLeftRadius: 30, borderTopRightRadius: 30, top: 2, borderBottomLeftRadius: 30, borderBottomRightRadius: 30, }} >
+            <View style = {{marginTop:10, marginLeft:15,height: 50,width: 50, backgroundColor:"white", borderRadius: 80, padding:10, alignItems:"center"}}>
+          <Ionicons name="speedometer" size={24} color="black" />
+            </View>
+            <Text style ={{flexDirection:"row",marginTop:20,marginLeft:11, color:"#6c6e72", fontSize:20 }}>KMS driven</Text>
+            <Text style ={{flexDirection:"row",marginTop:10,marginLeft:12, color:"black", fontSize:20, fontWeight:"500" }}>2000 KM</Text>
+
+          </View>
+          <View style={{ backgroundColor: "#f3f5f7", height: 165, width: 120, marginLeft: 15, marginTop: 10, borderTopLeftRadius: 30, borderTopRightRadius: 30, top: 2, borderBottomLeftRadius: 30, borderBottomRightRadius: 30, }} >
+            <View style = {{marginTop:10, marginLeft:15,height: 50,width: 50, backgroundColor:"white", borderRadius: 80, padding:10, alignItems:"center"}}>
+            <MaterialCommunityIcons name="fuel" size={24} color="black" />
+            </View>
+            <Text style ={{flexDirection:"row",marginTop:20,marginLeft:15, color:"#6c6e72", fontSize:20 }}>Fuel</Text>
+            <Text style ={{flexDirection:"row",marginTop:10,marginLeft:15, color:"black", fontSize:20, fontWeight:"500" }}>Petrol</Text>
 
           </View>
         </View>
-
+      <View style={{flexDirection:"row", alignItems: 'center'}}>
+        <Text style={{ marginBottom: 0, marginLeft:15, fontSize:30}}>Price</Text>
+        <View style ={{height:90, width:300, backgroundColor:"#22262b", marginLeft:20,  borderRadius:30, justifyContent:"center" }}>
+          <Text style={{color:"white", alignSelf:"center", fontSize:50}}>$12000</Text>
+        </View>
+      </View>
       </View>
     </View>
 
