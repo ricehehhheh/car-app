@@ -6,7 +6,7 @@ export const carList1 = [
     // },
     {
         id: 2,
-        name: 'Chevrolet',
+        name: 'Cheverlot',
         image: require('../Assets/car_logos/chevrolet.png')
     },
     // {

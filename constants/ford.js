@@ -1,0 +1,16 @@
+export const ford = [
+    { id: 27, name: 'EcoSport' },
+    { id: 28, name: 'EcoSport Ambiente' },
+    { id: 29, name: 'EcoSport Titanium' },
+    { id: 30, name: 'EcoSport Trend' },
+    { id: 31, name: 'Endeavor 4x4' },
+    { id: 32, name: 'Fiesta' },
+    { id: 33, name: 'Fiesta SXi' },
+    { id: 34, name: 'Figo' },
+    { id: 35, name: 'Figo Diesel' },
+    { id: 36, name: 'Figo Duratorq' },
+    { id: 37, name: 'Figo Petrol' },
+    { id: 38, name: 'Fusion 1.4' },
+    { id: 39, name: 'Ikon 1.3' },
+    { id: 40, name: 'Ikon 1.6' },
+];

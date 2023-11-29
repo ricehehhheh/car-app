@@ -1,0 +1,18 @@
+export const cheverlot = [
+    { id: 1, name: 'Beat' },
+    { id: 2, name: 'Beat Diesel' },
+    { id: 3, name: 'Beat LS' },
+    { id: 4, name: 'Beat LT' },
+    { id: 5, name: 'Beat PS' },
+    { id: 6, name: 'Cruze LTZ' },
+    { id: 7, name: 'Enjoy' },
+    { id: 8, name: 'Enjoy 1.4' },
+    { id: 9, name: 'Sail 1.2' },
+    { id: 10, name: 'Sail UVA' },
+    { id: 11, name: 'Spark' },
+    { id: 12, name: 'Spark 1.0' },
+    { id: 13, name: 'Spark LS' },
+    { id: 14, name: 'Spark LT' },
+    { id: 15, name: 'Tavera LS' },
+    { id: 16, name: 'Tavera Neo' },
+];
